@@ -59,14 +59,20 @@ box-sizing: border-box;
     opacity: 50%;
 }
 .plant-card{
+   width: 90%;
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    margin:  auto;
 }
 .card-img{
     width: 20%;
+    height: auto;
+}
+.card-img>img{
+    width: 100%;
 }
 .card-des{
     display: flex; 
@@ -75,7 +81,7 @@ box-sizing: border-box;
     gap: 2px;
 }
 .card-des>h6{
-    font-size: 120%;
+    font-size: 1.2em;
 }
 .card-des>button{
     width: 100%;
@@ -109,5 +115,8 @@ box-sizing: border-box;
     }
     .right-ban{
         width: 100%;
+    }
+    .card-img{
+        width: 45%;
     }
 }
