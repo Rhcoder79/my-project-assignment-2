@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+/*  header part */
+ .head{        display: flex;
+        justify-content: space-around;
+        align-items: center;
+margin-top: 10px;
+box-sizing: border-box;
+}
+
+.fir-head>img{    width: 80%;
+}
+.sec-head{
+    display: flex;
+    gap: 20px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.card::before{
+    content: url(img/shopping-cart.png);
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+/* banner section*/
+ .banner{    display: flex;
+    justify-content: space-around;
+    align-items: center;
+ }
+ 
+ .left-ban>h1{
+   font-size:4vw ;
+   margin-bottom: 5px;
+ }
+ .left-ban>p{
+    font-size: 2vw;
+    color: #000000;
+    opacity: 50%;
+}
+.right-ban{
+    width: 40%;
+}
+.right-ban>img{
+   width: 100%;
+}
+/* plant section start */
+.plant-head>h1{
+ text-align: center;
+ font-size: 4vw;
+ 
+}
+.plant-head>p{
+    margin-top: 5px;
+    text-align: center;
+    font-size: 2vw;
+    opacity: 50%;
+}
+.plant-card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.card-img{
+    width: 20%;
+}
+.card-des{
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+.card-des>h6{
+    font-size: 120%;
+}
+.card-des>button{
+    width: 100%;
+    background-color: #E95A08;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+    @media screen and (max-width:876px) {
+    .head{
+        justify-content: space-between;
+    }
+    .sec-head{
+        visibility: hidden;
+    }
+    .card{
+        visibility: visible;
+    }
+    .banner{
+        display: flex;
+           gap: 10px;
+        flex-direction: column-reverse;
+        box-sizing: border-box;
+        margin-left: 10px;
+    }
+    .left-ban{
+        width: 100%;
+    }
+    .right-ban{
+        width: 100%;
+    }
+}
