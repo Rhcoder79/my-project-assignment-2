@@ -32,11 +32,11 @@ box-sizing: border-box;
  }
  
  .left-ban>h1{
-   font-size:4vw ;
+   font-size:3em ;
    margin-bottom: 5px;
  }
  .left-ban>p{
-    font-size: 2vw;
+    font-size: 2em;
     color: #000000;
     opacity: 50%;
 }
@@ -49,13 +49,13 @@ box-sizing: border-box;
 /* plant section start */
 .plant-head>h1{
  text-align: center;
- font-size: 4vw;
+ font-size: 4em;
  
 }
 .plant-head>p{
     margin-top: 5px;
     text-align: center;
-    font-size: 2vw;
+    font-size: 2em;
     opacity: 50%;
 }
 .plant-card{
@@ -96,6 +96,7 @@ box-sizing: border-box;
     @media screen and (max-width:876px) {
     .head{
         justify-content: space-between;
+        margin:  0 10px;
     }
     .sec-head{
         visibility: hidden;
@@ -113,6 +114,7 @@ box-sizing: border-box;
     .left-ban{
         width: 100%;
     }
+    
     .right-ban{
         width: 100%;
     }
