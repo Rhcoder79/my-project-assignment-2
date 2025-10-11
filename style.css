@@ -76,7 +76,7 @@ box-sizing: border-box;
          gap: 2px;}
 .card-des>h6{ font-size: 1.2em;}
 .card-des>button{  background-color: #E95A08; 
-    width: 100%;
+    max-width: 100%;
      color: #fff; 
      font-weight: bold;
        border: none;  
@@ -135,23 +135,64 @@ height: 100%;
     visibility:hidden;
  }
   .lat-img{
-    width: 100%;
     height: auto;
     display: flex;
+    width: 90%;
     justify-content: space-evenly;
-    background-color: red;
     box-sizing: border-box;
+    margin: auto;
   }
   .left-img{
     display: flex;
     flex-direction: column;
     gap: 20px;
+   width: 25%;
+}
+.left-upper{
+    width: 100%;
+    position: relative;
+}
+.left-upper>img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+.left-lower{
+    width: 100%;
+        position: relative;
+
+}
+.left-lower>img{
+    max-width: 100%;
+        border-radius: 10px;
 
 }
 .right-img{
+    width: 50%;
+        position: relative;
+
 }
 .right-img>img{
+    max-width: 100%;
+        border-radius: 20px;
+        margin: 5px 0 5px 0;
 }
+.under-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+        text-align: center;
+}
+.under-text>h1{
+    font-size: 2em;
+}
+.under-text>a{
+         color: #fff;
+         font-size: 1em;
+         text-align: center;
+
+}
+
 @media screen and  (max-width:876px)
  {
     .head{
@@ -235,5 +276,29 @@ height: 100%;
         font-size: 4vw;} 
       .lat-fir>p{  
         font-size: 2vw; color:#555; }
+        .lat-img{
+            flex-direction: column;
+        }
+        .left-img{
+            width: 100%;
+            gap: 20px;
+        }
+        
+        .left-upper>img{
+            width: 100%;
+        }
+        .left-lower>img{
+            width: 100%;
+        }
+        .lat-img{
+            gap: 20px;
+        }
+        .right-img{
+            width: 100%;
+        }
+        .right-img>img{
+            width: 100%;
+        }
+
 
 }
