@@ -52,19 +52,15 @@ box-sizing: border-box;
  font-size: 4em;
 }
 .plant-head>p{
-    margin-top: 5px;
-    text-align: center;
-    font-size: 2em;
-    opacity: 50%;
+    margin-top: 5px;  text-align: center;  font-size: 2em;  opacity: 50%;
 }
 .plant-card{
    width: 90%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: space-between;
-    align-items: center;
-    margin:  auto;
+      display: flex; 
+        flex-wrap: wrap; 
+         gap: 10px;
+          justify-content: space-between; 
+          align-items: center; margin:  auto;
 }
 .card-img{
     width: 20%;
@@ -75,22 +71,18 @@ box-sizing: border-box;
 }
 .card-des{
     display: flex; 
-    flex-direction: column;
-    align-items: center;
-    gap: 2px;
-}
-.card-des>h6{
-    font-size: 1.2em;
-}
-.card-des>button{
-    background-color: #E95A08;
-    width: 100%;
-  color: #fff;
-    font-weight: bold;
-    border: none;
-    box-sizing: border-box;
-    padding: 5px;
-}
+     flex-direction: column;
+       align-items: center;
+         gap: 2px;}
+.card-des>h6{ font-size: 1.2em;}
+.card-des>button{  background-color: #E95A08; 
+    max-width: 100%;
+     color: #fff; 
+     font-weight: bold;
+       border: none;  
+       box-sizing: border-box; 
+     padding: 5px;
+    }
 
 /* flower-lover section start */
   .plant-lover{
@@ -144,9 +136,7 @@ height: 100%;
 
 
 
-
-
-@media screen and (max-width:876px)
+@media screen and  (max-width:876px)
  {
     .head{
         justify-content: space-between;
@@ -175,6 +165,7 @@ height: 100%;
     .card-img{
         width: 45%;
     }
+    
    .plant-lover{
     display: flex;
     flex-direction: column;
@@ -207,9 +198,14 @@ height: 100%;
    
    
 }
-@media screen and (max-width:650px)
+
+
+@media screen and (max-width:750px)
 {
     .flo-head{
-        font-size: 36px;
+        font-size: 4vw;
+    }
+    .des-info>li{
+        font-size: 2vw;
     }
 }
