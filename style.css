@@ -185,6 +185,7 @@ height: 100%;
 }
 .under-text>h1{
     font-size: 2em;
+    color: #fff;
 }
 .under-text>a{
          color: #fff;
@@ -192,7 +193,27 @@ height: 100%;
          text-align: center;
 
 }
-
+.join-img{
+    width: 100%;
+    position: relative;
+}
+.join-img>img{
+    width: 100%;
+}
+.join-des{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    
+}
+.join-des>h1{
+    color: #fff;
+    font-size: 4vw;
+}
+.text{
+    background-color: #fff;
+}
 @media screen and  (max-width:876px)
  {
     .head{
