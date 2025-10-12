@@ -202,7 +202,7 @@ height: 100%;
 }
 .join-des{
     position: absolute;
-    top: 40%;
+    top: 50%;
     left: 50%;
     transform: translate(-50%,-50%);
     
@@ -210,9 +210,27 @@ height: 100%;
 .join-des>h1{
     color: #fff;
     font-size: 4vw;
+    margin-bottom: 1vw;
+    margin-left: 6vw;
+}
+.input{
+    display: flex;
 }
 .text{
     background-color: #fff;
+    padding:  .5vw 1.5vw ;
+    width: 42vw;
+    height: 8vh;
+    border: none;
+}
+.submit{
+    width: 12vw;
+    height: 8vh;
+    background-color: #E95A08;
+    border: none;
+    color: #fff;
+    font-weight:600;
+    font-size: 1.5vw;
 }
 @media screen and  (max-width:876px)
  {
@@ -292,6 +310,7 @@ height: 100%;
         padding: 5px;
         box-sizing: border-box;
         zoom: 150%;
+        margin-bottom: 6vh;
      }
       .lat-head{  
         font-size: 4vw;} 
